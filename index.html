@@ -1,0 +1,13 @@
+<body>
+    <script>
+        (() => {
+            document.cookie = "inner=foo";
+            console.log(document.cookie);
+            console.log(document.cookie);
+
+            document.cookie = "inner=bar";
+            console.log(document.cookie);
+            console.log(document.cookie);
+        })();
+    </script>
+</body>
